@@ -1,0 +1,22 @@
+# Build directories
+build/
+
+# Compiled files
+*.o
+*.so
+*.a
+*.out
+
+# Executables
+main
+main_normal
+
+# Profiling output
+callgrind.out.*
+
+# Python cache
+__pycache__/
+*.pyc
+
+part1/main_before_conditional.asm
+part1/main_before_tests.asm
